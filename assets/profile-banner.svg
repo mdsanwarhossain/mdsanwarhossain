@@ -1,0 +1,86 @@
+<svg width="1280" height="400" viewBox="0 0 1280 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Md Sanwar Hossain — Full Stack Software Engineer, Backend Specialist">
+  <title>Md Sanwar Hossain — Full Stack Software Engineer · Backend Specialist</title>
+  <defs>
+    <!-- Indigo &amp; Gold: the default palette of mdsanwarhossain.me -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B1F"/>
+      <stop offset="0.52" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="72" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FCD34D" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="880" y1="80" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A5B4FC"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#4F46E5" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#A5B4FC" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="400" rx="26" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="26" fill="url(#grid)"/>
+  <circle cx="1040" cy="200" r="260" fill="url(#halo)"/>
+
+  <!-- service mesh: one core, six services, the edges between them -->
+  <g stroke="#818CF8" stroke-opacity="0.20" fill="none">
+    <circle cx="1040" cy="200" r="168"/>
+    <circle cx="1040" cy="200" r="112"/>
+  </g>
+  <circle cx="1040" cy="200" r="112" stroke="#FBBF24" stroke-opacity="0.22" stroke-dasharray="3 9" fill="none"/>
+  <g stroke="url(#wire)" stroke-width="1.4" stroke-opacity="0.65">
+    <path d="M1040 200H1152M1040 200L1096 297M1040 200L984 297M1040 200H928M1040 200L984 103M1040 200L1096 103"/>
+    <path d="M1152 200L1096 297L984 297L928 200L984 103L1096 103Z" stroke-opacity="0.32"/>
+  </g>
+  <g fill="#0B1026" stroke="#A5B4FC" stroke-width="1.6">
+    <circle cx="1152" cy="200" r="9"/><circle cx="1096" cy="297" r="9"/>
+    <circle cx="984" cy="297" r="9"/><circle cx="928" cy="200" r="9"/>
+    <circle cx="984" cy="103" r="9"/><circle cx="1096" cy="103" r="9"/>
+  </g>
+  <g fill="#FBBF24" filter="url(#glow)">
+    <circle cx="1152" cy="200" r="3.2"/><circle cx="984" cy="103" r="3.2"/><circle cx="1096" cy="297" r="3.2"/>
+  </g>
+  <circle cx="1040" cy="200" r="27" fill="#4F46E5" fill-opacity="0.9" stroke="#FCD34D" stroke-width="1.6" stroke-opacity="0.8"/>
+  <text x="1040" y="207" text-anchor="middle" fill="#EEF2FF" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700">&#123; &#125;</text>
+
+  <!-- availability -->
+  <rect x="72" y="56" width="298" height="31" rx="15.5" fill="#F59E0B" fill-opacity="0.13" stroke="#FBBF24" stroke-opacity="0.38"/>
+  <circle cx="92" cy="71.5" r="4" fill="#FCD34D"/>
+  <text x="106" y="76" fill="#FCD34D" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.7">AVAILABLE FOR NEW OPPORTUNITIES</text>
+
+  <!-- identity -->
+  <text x="70" y="152" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700">Md Sanwar Hossain</text>
+  <text x="73" y="187" fill="#A5B4FC" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="0.4">Full Stack Software Engineer &#183; Backend Specialist</text>
+  <text x="73" y="219" fill="#E0E7FF" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5">Java &#183; Spring Boot &#183; Microservices &#183; Angular &#183; Docker &#183; PostgreSQL</text>
+  <path d="M73 243H430" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+  <text x="73" y="277" fill="#C7D2FE" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Resilient microservices, secure REST APIs, cloud-ready delivery.</text>
+
+  <!-- figures that match the ones on mdsanwarhossain.me -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <g fill="#FFFFFF" fill-opacity="0.04" stroke="#818CF8" stroke-opacity="0.24">
+      <rect x="72" y="306" width="158" height="48" rx="11"/>
+      <rect x="244" y="306" width="158" height="48" rx="11"/>
+      <rect x="416" y="306" width="158" height="48" rx="11"/>
+      <rect x="588" y="306" width="158" height="48" rx="11"/>
+    </g>
+    <g fill="#FBBF24" font-size="17" font-weight="700">
+      <text x="88" y="329">2+</text><text x="260" y="329">6</text><text x="432" y="329">84</text><text x="604" y="329">3</text>
+    </g>
+    <g fill="#A5B4FC" font-size="10.5" letter-spacing="1.2">
+      <text x="88" y="345">YEARS EXPERIENCE</text>
+      <text x="260" y="345">SHIPPED PROJECTS</text>
+      <text x="432" y="345">TECHNOLOGIES</text>
+      <text x="604" y="345">PAPERS IN REVIEW</text>
+    </g>
+  </g>
+</svg>
