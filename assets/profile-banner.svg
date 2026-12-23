@@ -1,5 +1,5 @@
-<svg width="1280" height="400" viewBox="0 0 1280 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Md Sanwar Hossain — Full Stack Software Engineer, Backend Specialist">
-  <title>Md Sanwar Hossain — Full Stack Software Engineer · Backend Specialist</title>
+<svg width="1280" height="400" viewBox="0 0 1280 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Md Sanwar Hossain — Software Engineer (Backend) and Independent Researcher: Java, Spring Boot, Microservices, Angular; empirical software engineering and computer vision research">
+  <title>Md Sanwar Hossain — Software Engineer (Backend) · Independent Researcher</title>
   <defs>
     <!-- Indigo &amp; Gold: the default palette of mdsanwarhossain.me -->
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
@@ -60,10 +60,10 @@
 
   <!-- identity -->
   <text x="70" y="152" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700">Md Sanwar Hossain</text>
-  <text x="73" y="187" fill="#A5B4FC" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="0.4">Full Stack Software Engineer &#183; Backend Specialist</text>
+  <text x="73" y="187" fill="#A5B4FC" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="0.4">Software Engineer (Backend) &#183; Independent Researcher</text>
   <text x="73" y="219" fill="#E0E7FF" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5">Java &#183; Spring Boot &#183; Microservices &#183; Angular &#183; Docker &#183; PostgreSQL</text>
   <path d="M73 243H430" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
-  <text x="73" y="277" fill="#C7D2FE" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Resilient microservices, secure REST APIs, cloud-ready delivery.</text>
+  <text x="73" y="277" fill="#C7D2FE" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Resilient microservices and secure REST APIs &#183; empirical SE and computer vision research</text>
 
   <!-- figures that match the ones on mdsanwarhossain.me -->
   <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">

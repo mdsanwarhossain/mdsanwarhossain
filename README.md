@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Md Sanwar Hossain — Full Stack Software Engineer, Backend Specialist: Java, Spring Boot, Microservices, Angular" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Md Sanwar Hossain — Software Engineer (Backend) and Independent Researcher: Java, Spring Boot, Microservices, Angular; empirical software engineering and computer vision research" width="100%" />
 </div>
 
 <div align="center">
