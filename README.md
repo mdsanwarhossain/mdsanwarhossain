@@ -12,6 +12,7 @@
 <div align="center">
   <sub>
     <a href="https://medium.com/@sanwarhossain">Medium</a> ·
+    <a href="https://x.com/sanwarscholar">Twitter</a> ·
     <a href="https://www.youtube.com/@MdSanwarHossainOfficial">YouTube</a> ·
     <a href="https://mdsanwarhossain.me/blog/">Blog</a> ·
     <a href="https://mdsanwarhossain.me/contact/">Contact</a>
